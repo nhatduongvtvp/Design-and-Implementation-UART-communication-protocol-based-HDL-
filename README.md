@@ -1,0 +1,2 @@
+# Design-and-Implementation-UART-communication-protocol-based-HDL-
+This HDL-based UART project serves as a practical exercise in simulating and functionally verifying a simple communication protocol. It follows a partial IC workflow, moving from specification to comprehensive RTL verification using UVM and SystemVerilog. Any further detailed information are documented in the README. Thank you for your review.
